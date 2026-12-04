@@ -3,6 +3,9 @@ locale = "en-us"
 title = "Yellanki Ravi Charan"
 theme = "PaperMod"
 
+[services.disqus]
+shortname = ""
+
 
 [pagination]
 pagerSize = 10
@@ -84,3 +87,8 @@ weight = 8
 name = "CI/CD"
 url = "/tags/ci-cd/"
 weight = 9
+
+[[menu.main]]
+name = "Feedback"
+url = "/feedback/"
+weight = 10
