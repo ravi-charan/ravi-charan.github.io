@@ -1,10 +1,16 @@
 ---
 title: "Feedback"
-comments: true
 ---
 
-## Share Feedback
-
-If you have reviewed this site or one of its technical guides, please leave constructive feedback below. Your comments can help improve the content and technical explanations.
-
-Comments are provided by Disqus. Guest commenting can accept a name and email, so a GitHub account is not required. Please do not post passwords, access tokens, or other sensitive information.
+{{< rawhtml >}}
+<iframe
+  src="https://docs.google.com/forms/d/e/1FAIpQLSf45_3yLmgmqw8izfLD-A7_V9kzXaBkIHI7SnS7gAeaXQF-5w/viewform?embedded=true"
+  title="Portfolio Feedback form"
+  width="100%"
+  height="1200"
+  frameborder="0"
+  marginheight="0"
+  marginwidth="0">
+  Loading…
+</iframe>
+{{< /rawhtml >}}

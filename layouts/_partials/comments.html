@@ -1,5 +1,0 @@
-{{- if site.Config.Services.Disqus.Shortname -}}
-  {{ partial "disqus.html" . }}
-{{- else -}}
-  <p>Disqus comments are not enabled yet. Configure the site's Disqus shortname in <code>hugo.toml</code> to enable them.</p>
-{{- end -}}

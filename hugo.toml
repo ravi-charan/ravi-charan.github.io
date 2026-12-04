@@ -3,10 +3,6 @@ locale = "en-us"
 title = "Yellanki Ravi Charan"
 theme = "PaperMod"
 
-[services.disqus]
-shortname = ""
-
-
 [pagination]
 pagerSize = 10
 
