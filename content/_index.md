@@ -8,9 +8,9 @@ title: "Home"
 
 AWS | Terraform | CI/CD | Kubernetes | Automation | Docker | Ansible
 
-Welcome to my learning journal where I document my daily learnings, projects, DevOps practices, cloud architectures, and certification journey.
+This site features practical guides, project notes, and implementation-focused articles on cloud infrastructure, DevOps, and reliability engineering.
 
-## Expertise
+## Core Areas
 
 - AWS
 - Terraform
@@ -21,6 +21,6 @@ Welcome to my learning journal where I document my daily learnings, projects, De
 
 ![Ravi Charan avatar](images/profile-avatar.svg)
 
-## Latest Learnings
+## Technical Articles
 
-Check out my latest posts below.
+Explore technical articles and hands-on guides covering these areas.

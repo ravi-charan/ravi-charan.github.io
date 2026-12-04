@@ -9,7 +9,7 @@ pagerSize = 10
 
 [params]
 author = "Yellanki Ravi Charan"
-description = "Senior DevOps Engineer | SRE | AWS | Terraform | CI/CD | Kubernetes | Automation | Docker | Ansible"
+description = "Senior DevOps Engineer and SRE with 13 years of experience in AWS, Terraform, CI/CD, Kubernetes, Docker, and infrastructure automation."
 
 defaultTheme = "dark"
 disableThemeToggle = false
@@ -23,7 +23,7 @@ ShowToc = true
 
 homeInfoParams = { 
   Title = "Hi, I'm Yellanki Ravi Charan 👋",
-  Content = "Working as a Senior DevOps Engineer | SRE, using AWS, Terraform, CI/CD, Kubernetes, Automation, Docker, and Ansible."
+  Content = "Senior DevOps Engineer and Site Reliability Engineer with 13 years of experience across AWS, Terraform, CI/CD, Kubernetes, Docker, and infrastructure automation."
 }
 
 [[params.socialIcons]]

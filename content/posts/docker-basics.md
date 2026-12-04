@@ -8,13 +8,11 @@ tags:
   - containers
 ---
 
-## What I Learned Today
+## Overview
 
-Today I started learning Docker fundamentals: writing a Dockerfile, building an image, running a container, mapping storage, and using Docker Compose.
+Containers package applications and their dependencies so they can run consistently across environments. A Docker image is the packaged template; a container is a running instance of that image.
 
-An **image** is a packaged template. A **container** is a running instance of that image.
-
-This guide has two separate examples: an Nginx site for learning image builds, volumes, networks, and Compose, followed by a Python API built with FastAPI.
+This tutorial uses two practical examples: an NGINX website to demonstrate image builds, volumes, networking, and Docker Compose, followed by a FastAPI service to illustrate how to containerize a Python API.
 
 > These examples assume Docker Desktop or Docker Engine is installed and running.
 

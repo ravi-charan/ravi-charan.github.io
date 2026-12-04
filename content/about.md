@@ -1,29 +1,19 @@
-title: "About me" 
+---
+title: "About"
+---
 
+## Professional Profile
 
+I am a Senior DevOps Engineer and Site Reliability Engineer with 13 years of experience.
 
-Hi, I'm Ravi Charan
+My areas of experience include:
 
+- AWS
+- Terraform and infrastructure as code
+- Ansible and infrastructure automation
+- CI/CD
+- Docker and Kubernetes
+- Site reliability engineering
 
-
-Senior DevOps and SRE Engineer with 13 years of experience in :
-
-
-
-> AWS
-
-> Terraform
-> Ansible
-
-> CI/CD
-
-> Docker
-
-> Kubernetes
-
-> Infrastructure Automation 
-
-
-
-This website document my daily learning journey.
+This site brings together practical guides, project notes, and technical articles on cloud infrastructure, DevOps, and reliability engineering.
 

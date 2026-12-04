@@ -6,11 +6,9 @@ tags:
   - docker
 ---
 
-## What I Practiced
+## Overview
 
-Today I enabled Kubernetes in Docker Desktop and deployed an NGINX application to a local cluster. This is a useful way to learn Kubernetes without creating a cloud account or paying for cloud resources.
-
-Docker Desktop runs the cluster on my computer. It is for local learning and testing, not a production or cloud-hosted cluster.
+This walkthrough covers enabling Kubernetes in Docker Desktop, deploying NGINX, and managing the application with `kubectl`. The cluster runs locally for development and testing; it does not create cloud infrastructure and is not intended for production workloads.
 
 ## Enable the Local Cluster
 

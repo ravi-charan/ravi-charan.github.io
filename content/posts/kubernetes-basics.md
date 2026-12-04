@@ -9,9 +9,9 @@ tags:
   - containers
 ---
 
-## What I Learned Today
+## Overview
 
-Today I started learning Kubernetes fundamentals: cluster architecture, workloads, namespaces, Services, deployments, and Amazon EKS.
+Kubernetes is a container orchestration platform for deploying, scheduling, scaling, and maintaining applications. It continuously reconciles the state of a cluster with the state declared in configuration. This guide covers core architecture and resources, including workloads, namespaces, Services, Deployments, and Amazon EKS.
 
 **Kubernetes** is a container orchestration platform. It maintains the desired state of an application, schedules containers onto machines, restarts failed containers, supports scaling, and provides networking.
 
