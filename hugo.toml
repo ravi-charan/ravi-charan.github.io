@@ -74,3 +74,13 @@ weight = 6
 name = "DevOps"
 url = "/tags/devops/"
 weight = 7
+
+[[menu.main]]
+name = "Linux"
+url = "/tags/linux/"
+weight = 8
+
+[[menu.main]]
+name = "CI/CD"
+url = "/tags/ci-cd/"
+weight = 9
