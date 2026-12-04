@@ -4,9 +4,6 @@ date: 2026-12-04
 draft: false
 tags:
   - docker
-  - kubernetes
-  - devops
-  - containers
 ---
 
 ## What I Practiced
