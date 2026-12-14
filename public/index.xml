@@ -1,43 +1,102 @@
-<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Home on Yellanki Ravi Charan</title><link>https://ravi-charan.github.io/</link><description>Recent content in Home on Yellanki Ravi Charan</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ravi-charan.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Kubernetes Basics: Pods, Nodes, Services, and EKS</title><link>https://ravi-charan.github.io/posts/kubernetes-basics/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/kubernetes-basics/</guid><description>&lt;h2 id="what-i-learned-today"&gt;What I Learned Today&lt;/h2&gt;
-&lt;p&gt;Today I started learning Kubernetes fundamentals: cluster architecture, workloads, namespaces, Services, deployments, and Amazon EKS.&lt;/p&gt;
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/"><channel><title>Home on Yellanki Ravi Charan</title><link>https://ravi-charan.github.io/</link><description>Recent content in Home on Yellanki Ravi Charan</description><generator>Hugo</generator><language>en-us</language><lastBuildDate>Mon, 14 Dec 2026 00:00:00 +0000</lastBuildDate><atom:link href="https://ravi-charan.github.io/index.xml" rel="self" type="application/rss+xml"/><item><title>Running Multiple Apps and Custom Pages on Local Kubernetes</title><link>https://ravi-charan.github.io/posts/kubernetes-multiple-apps-configmap/</link><pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/kubernetes-multiple-apps-configmap/</guid><description>&lt;p&gt;This lesson builds on &lt;a href="https://ravi-charan.github.io/posts/docker-desktop-kubernetes/"&gt;Running Kubernetes Locally with Docker Desktop&lt;/a&gt;. It covers deploying a second web app, exposing it with a Service, and serving a custom HTML page from a ConfigMap.&lt;/p&gt;
+&lt;h2 id="check-the-local-cluster"&gt;Check the Local Cluster&lt;/h2&gt;
+&lt;p&gt;Make sure Docker Desktop Kubernetes is running and &lt;code&gt;kubectl&lt;/code&gt; is using its context:&lt;/p&gt;
+&lt;div class="highlight"&gt;&lt;pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;-webkit-text-size-adjust:none;"&gt;&lt;code class="language-powershell" data-lang="powershell"&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;kubectl config get-contexts
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;kubectl config use-context docker-desktop
+&lt;/span&gt;&lt;/span&gt;&lt;span style="display:flex;"&gt;&lt;span&gt;kubectl get deployments,pods,services
+&lt;/span&gt;&lt;/span&gt;&lt;/code&gt;&lt;/pre&gt;&lt;/div&gt;&lt;p&gt;If &lt;code&gt;docker-desktop&lt;/code&gt; is not listed, check that Kubernetes is enabled and running in Docker Desktop before continuing.&lt;/p&gt;</description></item><item><title>CI/CD with Jenkins: Principles and Pipeline Design</title><link>https://ravi-charan.github.io/posts/ci-cd-jenkins/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/ci-cd-jenkins/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Continuous Integration and Continuous Delivery or Deployment (CI/CD) automate the process of validating, packaging, and releasing software. This guide introduces the core concepts and explains how Jenkins can orchestrate a pipeline. Project-specific Jenkinsfiles and scripts can be added as the build and deployment requirements are defined.&lt;/p&gt;
+&lt;h2 id="cicd-fundamentals"&gt;CI/CD Fundamentals&lt;/h2&gt;
+&lt;h3 id="continuous-integration"&gt;Continuous Integration&lt;/h3&gt;
+&lt;p&gt;Continuous Integration (CI) means frequently merging small code changes into a shared repository and automatically running checks against those changes. A CI pipeline commonly performs:&lt;/p&gt;</description></item><item><title>Linux Administration: Commands, vi, Networking, and EBS Resizing</title><link>https://ravi-charan.github.io/posts/linux-administration-commands/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/linux-administration-commands/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;This guide covers commonly used Linux administration commands, essential &lt;code&gt;vi&lt;/code&gt; editor operations, network troubleshooting, and a step-by-step process for increasing an AWS EBS volume and extending the space available to Linux.&lt;/p&gt;
+&lt;p&gt;Commands may vary slightly between distributions. Examples use a Bash shell and assume you have the required permissions. Use &lt;code&gt;sudo&lt;/code&gt; only for commands that need administrative access.&lt;/p&gt;
+&lt;h2 id="essential-linux-commands"&gt;Essential Linux Commands&lt;/h2&gt;
+&lt;h3 id="navigation-and-files"&gt;Navigation and Files&lt;/h3&gt;
+&lt;table&gt;
+&lt;thead&gt;
+&lt;tr&gt;
+&lt;th&gt;Command&lt;/th&gt;
+&lt;th&gt;Usage&lt;/th&gt;
+&lt;/tr&gt;
+&lt;/thead&gt;
+&lt;tbody&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;pwd&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Print the current working directory.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;ls -lah&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;List files, including hidden files, with readable sizes and details.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;cd /path/to/dir&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Change to a directory.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;mkdir -p /path/to/dir&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Create a directory and any missing parent directories.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;cp -a source destination&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Copy files or directories while preserving common attributes.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;mv source destination&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Move or rename a file or directory.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;less /var/log/syslog&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Read a file one screen at a time; press &lt;code&gt;q&lt;/code&gt; to exit.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;grep -n &amp;quot;error&amp;quot; /var/log/syslog&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Find matching lines and show their line numbers.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;tr&gt;
+&lt;td&gt;&lt;code&gt;find /var/log -type f -name &amp;quot;*.log&amp;quot;&lt;/code&gt;&lt;/td&gt;
+&lt;td&gt;Find log files under a directory.&lt;/td&gt;
+&lt;/tr&gt;
+&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;p&gt;Review paths carefully before using commands that modify or remove files.&lt;/p&gt;</description></item><item><title>Running Kubernetes Locally with Docker Desktop</title><link>https://ravi-charan.github.io/posts/docker-desktop-kubernetes/</link><pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/docker-desktop-kubernetes/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;This walkthrough covers enabling Kubernetes in Docker Desktop, deploying NGINX, and managing the application with &lt;code&gt;kubectl&lt;/code&gt;. The cluster runs locally for development and testing; it does not create cloud infrastructure and is not intended for production workloads.&lt;/p&gt;
+&lt;h2 id="enable-the-local-cluster"&gt;Enable the Local Cluster&lt;/h2&gt;
+&lt;p&gt;In Docker Desktop, open &lt;strong&gt;Settings → Kubernetes&lt;/strong&gt;, enable Kubernetes, and select &lt;strong&gt;Apply &amp;amp; Restart&lt;/strong&gt;. Wait for Kubernetes to finish starting. Enabling or disabling this local cluster is done in Docker Desktop; &lt;code&gt;kubectl&lt;/code&gt; is used to manage resources inside it.&lt;/p&gt;</description></item><item><title>Kubernetes Basics: Pods, Nodes, Services, and EKS</title><link>https://ravi-charan.github.io/posts/kubernetes-basics/</link><pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/kubernetes-basics/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Kubernetes is a container orchestration platform for deploying, scheduling, scaling, and maintaining applications. It continuously reconciles the state of a cluster with the state declared in configuration. This guide covers core architecture and resources, including workloads, namespaces, Services, Deployments, and Amazon EKS.&lt;/p&gt;
 &lt;p&gt;&lt;strong&gt;Kubernetes&lt;/strong&gt; is a container orchestration platform. It maintains the desired state of an application, schedules containers onto machines, restarts failed containers, supports scaling, and provides networking.&lt;/p&gt;
-&lt;p&gt;The Docker container is the application package. Kubernetes decides where that container runs and how it is exposed and managed.&lt;/p&gt;
-&lt;h2 id="how-kubernetes-works"&gt;How Kubernetes Works&lt;/h2&gt;
-&lt;p&gt;The workflow is:&lt;/p&gt;</description></item><item><title>Docker Basics: Images, Volumes, Compose, and FastAPI</title><link>https://ravi-charan.github.io/posts/docker-basics/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/docker-basics/</guid><description>&lt;h2 id="what-i-learned-today"&gt;What I Learned Today&lt;/h2&gt;
-&lt;p&gt;Today I started learning Docker fundamentals: writing a Dockerfile, building an image, running a container, mapping storage, and using Docker Compose.&lt;/p&gt;
-&lt;p&gt;An &lt;strong&gt;image&lt;/strong&gt; is a packaged template. A &lt;strong&gt;container&lt;/strong&gt; is a running instance of that image.&lt;/p&gt;
-&lt;p&gt;This guide has two separate examples: an Nginx site for learning image builds, volumes, networks, and Compose, followed by a Python API built with FastAPI.&lt;/p&gt;
+&lt;p&gt;The Docker container is the application package. Kubernetes decides where that container runs and how it is exposed and managed.&lt;/p&gt;</description></item><item><title>Docker Basics: Images, Volumes, Compose, and FastAPI</title><link>https://ravi-charan.github.io/posts/docker-basics/</link><pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/docker-basics/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Containers package applications and their dependencies so they can run consistently across environments. A Docker image is the packaged template; a container is a running instance of that image.&lt;/p&gt;
+&lt;p&gt;This tutorial uses two practical examples: an NGINX website to demonstrate image builds, volumes, networking, and Docker Compose, followed by a FastAPI service to illustrate how to containerize a Python API.&lt;/p&gt;
 &lt;blockquote&gt;
 &lt;p&gt;These examples assume Docker Desktop or Docker Engine is installed and running.&lt;/p&gt;
-&lt;/blockquote&gt;</description></item><item><title>My First Learning Post</title><link>https://ravi-charan.github.io/posts/my-first-learning/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/my-first-learning/</guid><description>&lt;h2 id="what-i-learned-today"&gt;What I Learned Today&lt;/h2&gt;
-&lt;p&gt;Today I learned about AWS S3 Lifecycle Policies.&lt;/p&gt;
-&lt;h3 id="key-points"&gt;Key Points&lt;/h3&gt;
+&lt;/blockquote&gt;</description></item><item><title>AWS S3 Lifecycle Policies: Automated Storage Management</title><link>https://ravi-charan.github.io/posts/my-first-learning/</link><pubDate>Tue, 17 Nov 2026 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/posts/my-first-learning/</guid><description>&lt;h2 id="overview"&gt;Overview&lt;/h2&gt;
+&lt;p&gt;Amazon S3 Lifecycle policies automate object transitions between storage classes and expiration based on configured rules. They help align storage costs with access patterns and retention requirements.&lt;/p&gt;
+&lt;h3 id="common-uses"&gt;Common Uses&lt;/h3&gt;
 &lt;ul&gt;
-&lt;li&gt;Reduce storage cost&lt;/li&gt;
-&lt;li&gt;Move objects to Glacier&lt;/li&gt;
-&lt;li&gt;Automate cleanup&lt;/li&gt;
+&lt;li&gt;Transition less frequently accessed objects to lower-cost storage classes.&lt;/li&gt;
+&lt;li&gt;Expire objects when retention requirements allow.&lt;/li&gt;
+&lt;li&gt;Apply lifecycle rules to selected objects using prefixes or tags.&lt;/li&gt;
 &lt;/ul&gt;
-&lt;h3 id="takeaway"&gt;Takeaway&lt;/h3&gt;
-&lt;p&gt;Lifecycle rules help optimize storage costs.&lt;/p&gt;</description></item><item><title/><link>https://ravi-charan.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/about/</guid><description>&lt;p&gt;title: &amp;ldquo;About me&amp;rdquo;&lt;/p&gt;
-&lt;p&gt;Hi, I&amp;rsquo;m Ravi Charan&lt;/p&gt;
-&lt;p&gt;Senior DevOps and SRE Engineer with 13 years of experience in :&lt;/p&gt;
-&lt;blockquote&gt;
-&lt;p&gt;AWS&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Terraform
-Ansible&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;CI/CD&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Docker&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Kubernetes&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;blockquote&gt;
-&lt;p&gt;Infrastructure Automation&lt;/p&gt;
-&lt;/blockquote&gt;
-&lt;p&gt;This website document my daily learning journey.&lt;/p&gt;</description></item></channel></rss>
+&lt;h3 id="considerations"&gt;Considerations&lt;/h3&gt;
+&lt;p&gt;Before applying a policy, review retrieval requirements, transition timing, storage-class minimum durations, and data-retention obligations.&lt;/p&gt;</description></item><item><title>About</title><link>https://ravi-charan.github.io/about/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/about/</guid><description>&lt;h2 id="professional-profile"&gt;Professional Profile&lt;/h2&gt;
+&lt;p&gt;I am a Senior DevOps Engineer and Site Reliability Engineer with 13 years of experience.&lt;/p&gt;
+&lt;p&gt;My areas of experience include:&lt;/p&gt;
+&lt;ul&gt;
+&lt;li&gt;AWS&lt;/li&gt;
+&lt;li&gt;Terraform and infrastructure as code&lt;/li&gt;
+&lt;li&gt;Ansible and infrastructure automation&lt;/li&gt;
+&lt;li&gt;CI/CD&lt;/li&gt;
+&lt;li&gt;Docker and Kubernetes&lt;/li&gt;
+&lt;li&gt;Site reliability engineering&lt;/li&gt;
+&lt;/ul&gt;
+&lt;p&gt;This site brings together practical guides, project notes, and technical articles on cloud infrastructure, DevOps, and reliability engineering.&lt;/p&gt;</description></item><item><title>Feedback</title><link>https://ravi-charan.github.io/feedback/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://ravi-charan.github.io/feedback/</guid><description>&lt;iframe
+src="https://docs.google.com/forms/d/e/1FAIpQLSf45_3yLmgmqw8izfLD-A7_V9kzXaBkIHI7SnS7gAeaXQF-5w/viewform?embedded=true"
+title="Portfolio Feedback form"
+width="100%"
+height="1200"
+frameborder="0"
+marginheight="0"
+marginwidth="0"&gt;
+Loading…
+&lt;/iframe&gt;</description></item></channel></rss>
